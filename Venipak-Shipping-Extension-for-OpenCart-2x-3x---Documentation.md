@@ -1,6 +1,3 @@
-# Venipak-Shipping-Extension-for-OpenCart-2.x---3.x
-
-
 ## Short Description
 
 This shipping extension allows you to define shipping to self-service post terminals "Venipak". Customers can select "Venipak" station's address from the list for Latvia, Estonia and Lithuania.
@@ -179,7 +176,7 @@ Replace the system/modification.xml file with the modification file you can get 
 
 ### Update "Venipak" destination addresses
 
-![alt_text](https://partneris.lv/image/documentation/venipak-2x-3x/venipak-nr3.png")
+![alt_text](https://partneris.lv/image/documentation/venipak-2x-3x/venipak-nr3.png)
 
 
 1. Go to admin <code><em>Extensions->Extensions->[Shipping]->Venipak</em></code> and click "Edit" .
